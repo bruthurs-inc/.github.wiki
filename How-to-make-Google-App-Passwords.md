@@ -10,3 +10,8 @@ We need to obtain an App Password for bruthurs.inc@gmail.com to allow the app to
 1. Select **2-Step Verification**
 1. Scroll down to **App passwords** and click it
 1. Create a new app matching `MY_HEROKU_APP_NAME` and copy the provided password
+
+Now we can set the `EMAIL_HOST_USER` and `EMAIL_HOST_PASSWORD` environment variables.
+
+1. `heroku config:set EMAIL_HOST_PASSWORD="PASTE_PASSWORD_HERE" --app MY_HEROKU_APP_NAME`
+1. `heroku config:set EMAIL_HOST_USER=bruthurs.inc@gmail.com --app MY_HEROKU_APP_NAME`
