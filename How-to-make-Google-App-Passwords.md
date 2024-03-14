@@ -1,4 +1,6 @@
-This was previously documented in backendtemplate README, but it's since been automated. Thought it'd be good to track how we did it in case we ever need to manually create one
+This was previously documented in backendtemplate README, but it's since been automated. Thought it'd be good to track how we did it in case we ever need to manually create one. We might want to make an app-specific app password for big time production apps where we don't want to use the default. But in reality using the same gmail app pw for all our apps should be fine
+
+------------------------------------------------
 
 These steps allow Django to send emails to users.
 
