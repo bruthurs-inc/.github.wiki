@@ -1,5 +1,3 @@
-# Onboarding
-
 ## Linters and Formatters
 
 After that's out of the way, set up the following in your [vscode editor](https://code.visualstudio.com/download).
