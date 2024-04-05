@@ -9,8 +9,6 @@ Notice how I didn't say "in your preferred editor"? That's because we have _stan
     - **Black** (extension ID: ms-python.black-formatter)
     - **isort** (extension ID: ms-python.isort)
 
-You just installed a linter/formatter combo (and an imports sorter) to cover both the frontend and backend projects we support.
-
 ## Update VSCode User Settings
     - `Press ⌘ + shift + P on Mac`
     - Search and select "user settings (json)"
