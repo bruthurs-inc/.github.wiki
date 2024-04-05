@@ -39,7 +39,7 @@ You just installed a linter/formatter combo (and an imports sorter) to cover bot
     - **ES7+** (extension ID: dsznajder.es7-react-js-snippets)
     - **Codeium** (extension ID: Codeium.codeium)
 
-## Restart VSCode for the fun of it
+> Note: make sure you Restart VSCode
 
 Now you're standardized, and the code you push should be a little less shitty. This setup should format code on save / paste and lint code for any problems that you miss. If you installed the optionals, this setup should also suggest AI-powered code snippets, highlight code in useful ways, and even let you know what dumbass broke the line you're fixing so you can make them feel bad about it.
 
