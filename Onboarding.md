@@ -41,4 +41,20 @@ Notice how I didn't say "in your preferred editor"? That's because we have _stan
 
 Now you're standardized, and the code you push should be a little less shitty. This setup should format code on save / paste and lint code for any problems that you miss. If you installed the optionals, this setup should also suggest AI-powered code snippets, highlight code in useful ways, and even let you know what dumbass broke the line you're fixing so you can make them feel bad about it.
 
+## Create local Expo Builds
+Do these installs:
+* `brew install fastlane`
+* `brew install cocoapods`
+
+Run this to build it for free:
+`eas build --profile local --platform ios`
+
+After it builds, open the tar file on your Mac. 
+Drag the .app file onto the simulator’s home screen
+Open the app in the simulator
+
+run `npx expo start` in the repo
+
+Then open the app in the simulator and find the server you just started ^. It should hot reload
+
 **Welcome!!**
