@@ -45,16 +45,27 @@ Now you're standardized, and the code you push should be a little less shitty. T
 Do these installs:
 * `brew install fastlane`
 * `brew install cocoapods`
+* `brew install expo-orbit`
 
 Run this to build it for free:
 `eas build --profile local --platform ios`
 
-After it builds, open the tar file on your Mac. 
-Drag the .app file onto the simulator’s home screen
-Open the app in the simulator
+Install the build on your iOS simulator with Expo Orbit:
 
-run `npx expo start` in the repo
+1. Open Orbit from your top menu bar
+1. Select iPhone 15 (or whatever, just not an ancient one)
+1. "Select build from local file"
+1. Orbit will launch the simulator
 
-Then open the app in the simulator and find the server you just started ^. It should hot reload
+Or install it manually:
+
+1. After it builds, open the tar file on your Mac. 
+1. Drag the .app file onto the simulator’s home screen
+1. Open the app in the simulator
+
+Regardless of Orbit on manual, do this next:
+
+1. run `npx expo start` in the repo
+1. open the app in the simulator and find the server you just started ^. It should hot reload on changes
 
 **Welcome!!**
